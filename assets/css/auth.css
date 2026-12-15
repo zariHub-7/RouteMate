@@ -1,0 +1,29 @@
+/* assets/css/auth.css — landing page + login/register layout */
+
+.landing-nav { display: flex; align-items: center; justify-content: space-between; padding: 18px 24px; max-width: 1180px; margin: 0 auto; }
+.landing-nav .links { display: flex; gap: 22px; }
+.landing-nav .links a { color: var(--text-secondary); font-weight: 600; font-size: 13.6px; }
+
+.hero { max-width: 1180px; margin: 0 auto; padding: 40px 24px 60px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 50px; align-items: center; }
+.hero h1 { font-size: 40px; line-height: 1.1; letter-spacing: -.01em; }
+.hero .sub { color: var(--text-secondary); font-size: 15px; margin: 16px 0 24px; max-width: 460px; }
+.hero-art { background: var(--primary-dark); border-radius: 24px; padding: 24px; color: #fff; }
+.hero-art .map { background: #123F3C; border-radius: 16px; height: 240px; }
+.trust-row { display: flex; gap: 30px; margin-top: 30px; flex-wrap: wrap; }
+.trust-row .num { font-size: 24px; font-weight: 700; color: var(--primary-dark); }
+.trust-row .lbl { font-size: 11.4px; color: var(--text-faint); }
+
+.section { max-width: 1180px; margin: 0 auto; padding: 46px 24px; }
+.section-dark { background: var(--primary-dark); color: #fff; max-width: none; }
+.section-dark .inner { max-width: 1180px; margin: 0 auto; }
+
+.auth-shell { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; }
+.auth-side { background: var(--primary-dark); color: #fff; padding: 44px; display: flex; flex-direction: column; justify-content: space-between; }
+.auth-wrap { display: flex; align-items: center; justify-content: center; padding: 30px; }
+.auth-card { width: 100%; max-width: 380px; }
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; padding-top: 20px; }
+  .hero h1 { font-size: 30px; }
+  .auth-shell { grid-template-columns: 1fr; }
+  .auth-side { display: none; }
+}

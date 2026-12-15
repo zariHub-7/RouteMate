@@ -1,0 +1,39 @@
+
+# Original duplicate project folder
+/ROUTEMATE/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+
+# User-uploaded content
+/uploads/*
+!/uploads/.gitkeep
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.cache
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies
+vendor/
+node_modules/
+
+# Compressed archives
+*.zip
+*.rar
+*.7z
+# Demo accounts and sample personal information
+/database/seed.php
+/database/seed.sql
